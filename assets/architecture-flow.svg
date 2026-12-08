@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="100%" height="100%" role="img" aria-label="HM//OS 3-Tier Clean Architecture Pipeline">
+  <defs>
+    <style><![CDATA[
+      .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+      .b { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
+      @keyframes corePulse { 0%, 100% { stroke-opacity: 0.95; } 50% { stroke-opacity: 0.35; } }
+      .cp { animation: corePulse 2.2s ease-in-out infinite; }
+    ]]></style>
+    <pattern id="gArch" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="fPkt" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="245" fill="#07060b"/>
+  <rect width="1200" height="245" fill="url(#gArch)"/>
+  <polygon points="1,1 1185,1 1199,15 1199,244 15,244 1,230" fill="none" stroke="#ff2a4d" stroke-opacity="0.38"/>
+
+  <!-- Header Strip -->
+  <rect x="1" y="1" width="1198" height="34" fill="#0e0b16"/>
+  <line x1="1" y1="35" x2="1199" y2="35" stroke="#f3f0e8" stroke-opacity="0.12"/>
+  <rect x="18" y="10" width="6" height="16" fill="#fcee0a"/>
+  <text x="34" y="22" class="m" font-size="11.5" font-weight="700" letter-spacing="2" fill="#f3f0e8">
+    <tspan fill="#fcee0a">ARCH //</tspan> PRODUCTION DATAFLOW — LAYERED SYSTEM DOCTRINE
+  </text>
+  <text x="1178" y="22" text-anchor="end" class="m" font-size="10.5" letter-spacing="1.5" fill="#39ff14">LATENCY: LOW · ZERO LEAKAGE</text>
+
+  <!-- PCB Connection Traces (Bus 1: UI <-> Core, Bus 2: Core <-> DB) -->
+  <g fill="none" stroke-width="1.8">
+    <path id="bus1Fwd" d="M 344,116 L 402,116 L 416,104 L 448,104" stroke="#ff36b0" stroke-opacity="0.4"/>
+    <path id="bus1Rev" d="M 448,144 L 416,144 L 402,132 L 344,132" stroke="#fcee0a" stroke-opacity="0.35"/>
+    <path id="bus2Fwd" d="M 752,104 L 784,104 L 798,116 L 856,116" stroke="#ff2a4d" stroke-opacity="0.45"/>
+    <path id="bus2Rev" d="M 856,132 L 798,132 L 784,144 L 752,144" stroke="#39ff14" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Animated Data Packets Traveling Along PCB Buses -->
+  <circle r="4" fill="#ff36b0" filter="url(#fPkt)">
+    <animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#bus1Fwd"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#fcee0a" filter="url(#fPkt)">
+    <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#bus1Rev"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#ff2a4d" filter="url(#fPkt)">
+    <animateMotion dur="1.9s" repeatCount="indefinite"><mpath href="#bus2Fwd"/></animateMotion>
+  </circle>
+  <circle r="3.5" fill="#39ff14" filter="url(#fPkt)">
+    <animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#bus2Rev"/></animateMotion>
+  </circle>
+
+  <!-- Bus Protocol Labels -->
+  <text x="396" y="92" text-anchor="middle" class="m" font-size="9.5" letter-spacing="1.2" fill="#ff36b0">REST / WSS</text>
+  <text x="396" y="162" text-anchor="middle" class="m" font-size="9.5" letter-spacing="1.2" fill="#fcee0a">TYPED DTOs</text>
+  <text x="804" y="92" text-anchor="middle" class="m" font-size="9.5" letter-spacing="1.2" fill="#ff2a4d">EF CORE / SQL</text>
+  <text x="804" y="162" text-anchor="middle" class="m" font-size="9.5" letter-spacing="1.2" fill="#39ff14">ACID / INDEXED</text>
+
+  <!-- NODE 1: SURFACE / CLIENT LAYER -->
+  <g transform="translate(32, 56)">
+    <polygon points="0,0 298,0 312,14 312,136 14,136 0,122" fill="#110d1a" stroke="#ff36b0" stroke-width="1.4"/>
+    <rect width="5" height="122" fill="#ff36b0"/>
+    <!-- Browser/HUD Vector Glyph -->
+    <g transform="translate(20, 18)" stroke="#ff36b0" fill="none" stroke-width="1.5">
+      <rect width="28" height="22" rx="2"/>
+      <line x1="0" y1="7" x2="28" y2="7"/>
+      <circle cx="5" cy="3.5" r="1" fill="#ff36b0"/>
+      <circle cx="9" cy="3.5" r="1" fill="#fcee0a"/>
+    </g>
+    <text x="58" y="27" class="m" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#ff36b0">LAYER 01 // SURFACE</text>
+    <text x="58" y="43" class="b" font-size="15.5" font-weight="700" fill="#f3f0e8">Client &amp; Interface</text>
+    <line x1="20" y1="56" x2="292" y2="56" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="20" y="78" class="b" font-size="12.5" fill="#a29db3">SSR/CSR interfaces, zero-CLS layouts,</text>
+    <text x="20" y="96" class="b" font-size="12.5" fill="#a29db3">live WebSocket feeds &amp; RBAC dashboards.</text>
+    <text x="20" y="121" class="m" font-size="10.5" font-weight="700" fill="#ff36b0">REACT · NEXT.JS · TS · TAILWIND</text>
+  </g>
+
+  <!-- NODE 2: TRANSPORT & BUSINESS RULES (CENTER CORE) -->
+  <g transform="translate(448, 50)">
+    <polygon points="0,0 288,0 304,16 304,148 16,148 0,132" fill="#160c16" stroke="#ff2a4d" stroke-width="1.8" class="cp"/>
+    <path d="M 0,18 L 0,0 L 18,0 M 286,0 L 304,18 M 304,130 L 304,148 L 286,148 M 18,148 L 0,130" fill="none" stroke="#fcee0a" stroke-width="2"/>
+    <!-- CPU Core Vector Glyph -->
+    <g transform="translate(20, 20)" stroke="#fcee0a" fill="none" stroke-width="1.5">
+      <rect x="4" y="4" width="20" height="20"/>
+      <rect x="9" y="9" width="10" height="10" fill="#ff2a4d"/>
+      <path d="M 9,0 V 4 M 19,0 V 4 M 9,24 V 28 M 19,24 V 28 M 0,9 H 4 M 0,19 H 4 M 24,9 H 28 M 24,19 H 28"/>
+    </g>
+    <text x="58" y="30" class="m" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#fcee0a">LAYER 02 // CORE ENGINE</text>
+    <text x="58" y="47" class="b" font-size="16" font-weight="700" fill="#f3f0e8">Transport &amp; Domain Rules</text>
+    <line x1="20" y1="60" x2="284" y2="60" stroke="#ff2a4d" stroke-opacity="0.3"/>
+    <text x="20" y="82" class="b" font-size="12.5" fill="#f3f0e8">Decoupled controllers, clean OOP services,</text>
+    <text x="20" y="100" class="b" font-size="12.5" fill="#a29db3">JWT/RBAC security &amp; real-time event hubs.</text>
+    <rect x="20" y="114" width="264" height="22" fill="#0a0810" stroke="#ff2a4d" stroke-opacity="0.5"/>
+    <text x="152" y="129" text-anchor="middle" class="m" font-size="10.5" font-weight="700" fill="#fcee0a">C# · ASP.NET CORE · NODE · EXPRESS</text>
+  </g>
+
+  <!-- NODE 3: STORAGE / PERSISTENCE -->
+  <g transform="translate(856, 56)">
+    <polygon points="0,0 298,0 312,14 312,136 14,136 0,122" fill="#0d1512" stroke="#39ff14" stroke-width="1.4"/>
+    <rect width="5" height="122" fill="#39ff14"/>
+    <!-- Database Cylinder Vector Glyph -->
+    <g transform="translate(20, 18)" stroke="#39ff14" fill="none" stroke-width="1.5">
+      <ellipse cx="13" cy="5" rx="12" ry="4"/>
+      <path d="M 1,5 V 19 C 1,21.5 6.4,23 13,23 C 19.6,23 25,21.5 25,19 V 5"/>
+      <path d="M 1,12 C 1,14.5 6.4,16 13,16 C 19.6,16 25,14.5 25,12"/>
+    </g>
+    <text x="56" y="27" class="m" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#39ff14">LAYER 03 // STORAGE</text>
+    <text x="56" y="43" class="b" font-size="15.5" font-weight="700" fill="#f3f0e8">Schema-First Persistence</text>
+    <line x1="20" y1="56" x2="292" y2="56" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="20" y="78" class="b" font-size="12.5" fill="#a29db3">Normalized relational models, document</text>
+    <text x="20" y="96" class="b" font-size="12.5" fill="#a29db3">stores, auth policies &amp; query indexing.</text>
+    <text x="20" y="121" class="m" font-size="10.5" font-weight="700" fill="#39ff14">POSTGRESQL · MONGODB · SUPABASE</text>
+  </g>
+
+  <!-- Bottom Principle Tagline -->
+  <text x="600" y="226" text-anchor="middle" class="m" font-size="10.5" letter-spacing="1.6" fill="#a29db3">
+    <tspan fill="#ff2a4d">01</tspan> DATA MODEL FIRST   ·   <tspan fill="#fcee0a">02</tspan> STRICT LAYER ISOLATION   ·   <tspan fill="#39ff14">03</tspan> PRODUCTION OBSERVABILITY &amp; RUNBOOKS
+  </text>
+</svg>

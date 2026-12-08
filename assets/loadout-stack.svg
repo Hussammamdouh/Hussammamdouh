@@ -1,121 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="100%" height="100%" role="img" aria-label="01 // LOADOUT — Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 385" width="100%" height="100%" role="img" aria-label="01 // LOADOUT — System Arsenal">
   <defs>
     <style><![CDATA[
-      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
-      .disp { font-family: 'Saira Extra Condensed', 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Arial Narrow', sans-serif; }
-      .body { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
+      .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+      .d { font-family: 'Saira Extra Condensed', 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Arial Narrow', sans-serif; }
     ]]></style>
-    <pattern id="gridLoadout" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035" stroke-width="1"/>
+    <pattern id="gLd" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035"/>
     </pattern>
-    <pattern id="hazardY" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
-      <rect width="10" height="20" fill="#fcee0a"/>
-      <rect x="10" width="10" height="20" fill="#0a0910"/>
-    </pattern>
-    <pattern id="scanLoad" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.3"/>
+    <pattern id="hLd" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="10" height="20" fill="#fcee0a"/><rect x="10" width="10" height="20" fill="#07060b"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="350" fill="#07060b"/>
-  <rect width="1200" height="350" fill="url(#gridLoadout)"/>
+  <rect width="1200" height="385" fill="#07060b"/>
+  <rect width="1200" height="385" fill="url(#gLd)"/>
 
-  <!-- Section Header -->
-  <g transform="translate(24, 18)">
-    <rect x="0" y="0" width="8" height="28" fill="#fcee0a"/>
-    <text x="20" y="21" class="mono" font-size="15" font-weight="700" letter-spacing="2.2" fill="#f3f0e8">
-      <tspan fill="#ff2a4d">01 //</tspan> LOADOUT — SYSTEM ARSENAL &amp; STACK
+  <!-- Header -->
+  <g transform="translate(20, 16)">
+    <polygon points="0,0 12,0 12,28 0,28" fill="#fcee0a"/>
+    <text x="24" y="20" class="m" font-size="15" font-weight="700" letter-spacing="2.2" fill="#f3f0e8">
+      <tspan fill="#ff2a4d">01 //</tspan> LOADOUT — TACTICAL ARSENAL &amp; RUNTIME ALLOCATION
     </text>
-    <rect x="976" y="9" width="176" height="8" fill="url(#hazardY)"/>
-    <line x1="0" y1="38" x2="1152" y2="38" stroke="#f3f0e8" stroke-opacity="0.14"/>
+    <rect x="960" y="8" width="200" height="8" fill="url(#hLd)"/>
+    <line x1="0" y1="38" x2="1160" y2="38" stroke="#ff2a4d" stroke-opacity="0.35"/>
   </g>
 
-  <!-- CARD 0x01: LANGUAGES -->
-  <g transform="translate(24, 72)">
-    <polygon points="0,0 554,0 566,12 566,124 0,124" fill="#100d18" stroke="#fcee0a" stroke-opacity="0.45" stroke-width="1.2"/>
-    <rect width="4" height="124" fill="#fcee0a"/>
-    <text x="20" y="28" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#fcee0a">0x01 // LANGUAGES</text>
-    <text x="548" y="28" text-anchor="end" class="mono" font-size="10" letter-spacing="1.4" fill="#a29db3">8 MODULES</text>
-    <line x1="20" y1="38" x2="548" y2="38" stroke="#f3f0e8" stroke-opacity="0.1"/>
-
-    <!-- Row 1 chips -->
-    <g transform="translate(20, 50)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="58" height="26" fill="#1a170a" stroke="#fcee0a" stroke-opacity="0.65"/><text x="29" y="17" text-anchor="middle" fill="#fcee0a">C#</text>
-      <rect x="68" y="0" width="114" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="125" y="17" text-anchor="middle" fill="#f3f0e8">TypeScript</text>
-      <rect x="192" y="0" width="154" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="269" y="17" text-anchor="middle" fill="#f3f0e8">JavaScript ES6+</text>
-      <rect x="356" y="0" width="84" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="398" y="17" text-anchor="middle" fill="#f3f0e8">Python</text>
-      <rect x="450" y="0" width="66" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="483" y="17" text-anchor="middle" fill="#f3f0e8">C++</text>
+  <!-- 0x01 // LANGUAGES -->
+  <g transform="translate(20, 68)">
+    <polygon points="0,0 554,0 570,16 570,144 14,144 0,130" fill="#100d18" stroke="#fcee0a" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M 0,18 V 0 H 18 M 554,0 L 570,16" fill="none" stroke="#fcee0a" stroke-width="2"/>
+    <text x="20" y="27" class="m" font-size="12" font-weight="700" letter-spacing="1.8" fill="#fcee0a">0x01 // CORE LANGUAGES</text>
+    <!-- Segmented Power Bar -->
+    <g transform="translate(384, 15)" fill="#fcee0a">
+      <rect x="0" width="10" height="10"/><rect x="13" width="10" height="10"/><rect x="26" width="10" height="10"/>
+      <rect x="39" width="10" height="10"/><rect x="52" width="10" height="10"/><rect x="65" width="10" height="10"/>
+      <rect x="78" width="10" height="10"/><rect x="91" width="10" height="10"/><rect x="104" width="10" height="10" fill-opacity="0.25"/>
+      <text x="166" y="9.5" text-anchor="end" class="m" font-size="10.5" font-weight="700">96%</text>
     </g>
-    <!-- Row 2 chips -->
-    <g transform="translate(20, 84)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="64" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="32" y="17" text-anchor="middle" fill="#f3f0e8">SQL</text>
-      <rect x="74" y="0" width="80" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="114" y="17" text-anchor="middle" fill="#f3f0e8">HTML5</text>
-      <rect x="164" y="0" width="74" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="201" y="17" text-anchor="middle" fill="#f3f0e8">CSS3</text>
-    </g>
-  </g>
+    <line x1="20" y1="40" x2="550" y2="40" stroke="#f3f0e8" stroke-opacity="0.1"/>
 
-  <!-- CARD 0x02: BACKEND -->
-  <g transform="translate(610, 72)">
-    <polygon points="0,0 554,0 566,12 566,124 0,124" fill="#100d18" stroke="#ff2a4d" stroke-opacity="0.5" stroke-width="1.2"/>
-    <rect width="4" height="124" fill="#ff2a4d"/>
-    <text x="20" y="28" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff2a4d">0x02 // BACKEND &amp; ARCHITECTURE</text>
-    <text x="548" y="28" text-anchor="end" class="mono" font-size="10" letter-spacing="1.4" fill="#a29db3">6 MODULES</text>
-    <line x1="20" y1="38" x2="548" y2="38" stroke="#f3f0e8" stroke-opacity="0.1"/>
-
-    <g transform="translate(20, 50)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="132" height="26" fill="#210b14" stroke="#ff2a4d" stroke-opacity="0.7"/><text x="66" y="17" text-anchor="middle" fill="#ff2a4d">ASP.NET Core</text>
-      <rect x="142" y="0" width="92" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="188" y="17" text-anchor="middle" fill="#f3f0e8">Node.js</text>
-      <rect x="244" y="0" width="112" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="300" y="17" text-anchor="middle" fill="#f3f0e8">Express.js</text>
-      <rect x="366" y="0" width="104" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="418" y="17" text-anchor="middle" fill="#f3f0e8">REST APIs</text>
+    <g transform="translate(20, 54)" class="m" font-size="11.5" font-weight="700">
+      <polygon points="0,0 74,0 82,8 82,30 0,30" fill="#211d08" stroke="#fcee0a"/><circle cx="14" cy="15" r="3" fill="#fcee0a"/><text x="47" y="19" text-anchor="middle" fill="#fcee0a">C# 12</text>
+      <polygon points="92,0 206,0 214,8 214,30 92,30" fill="#211d08" stroke="#fcee0a" stroke-opacity="0.7"/><circle cx="106" cy="15" r="3" fill="#fcee0a"/><text x="159" y="19" text-anchor="middle" fill="#f3f0e8">TypeScript</text>
+      <rect x="224" y="0" width="154" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="301" y="19" text-anchor="middle" fill="#f3f0e8">JavaScript ES6+</text>
+      <rect x="388" y="0" width="80" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="428" y="19" text-anchor="middle" fill="#f3f0e8">Python</text>
+      <rect x="478" y="0" width="54" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="505" y="19" text-anchor="middle" fill="#f3f0e8">C++</text>
     </g>
-    <g transform="translate(20, 84)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="116" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="58" y="17" text-anchor="middle" fill="#f3f0e8">WebSockets</text>
-      <rect x="126" y="0" width="174" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="213" y="17" text-anchor="middle" fill="#f3f0e8">Clean OOP &amp; Layers</text>
+    <g transform="translate(20, 94)" class="m" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="88" height="28" fill="#161320" stroke="#fcee0a" stroke-opacity="0.4"/><text x="44" y="18" text-anchor="middle" fill="#fcee0a">SQL / T-SQL</text>
+      <rect x="98" y="0" width="82" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="139" y="18" text-anchor="middle" fill="#a29db3">HTML5</text>
+      <rect x="190" y="0" width="76" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="228" y="18" text-anchor="middle" fill="#a29db3">CSS3</text>
     </g>
   </g>
 
-  <!-- CARD 0x03: FRONTEND -->
-  <g transform="translate(24, 210)">
-    <polygon points="0,0 554,0 566,12 566,124 0,124" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.5" stroke-width="1.2"/>
-    <rect width="4" height="124" fill="#ff36b0"/>
-    <text x="20" y="28" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff36b0">0x03 // FRONTEND &amp; INTERFACE</text>
-    <text x="548" y="28" text-anchor="end" class="mono" font-size="10" letter-spacing="1.4" fill="#a29db3">6 MODULES</text>
-    <line x1="20" y1="38" x2="548" y2="38" stroke="#f3f0e8" stroke-opacity="0.1"/>
-
-    <g transform="translate(20, 50)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="82" height="26" fill="#210d1e" stroke="#ff36b0" stroke-opacity="0.7"/><text x="41" y="17" text-anchor="middle" fill="#ff36b0">React</text>
-      <rect x="92" y="0" width="92" height="26" fill="#210d1e" stroke="#ff36b0" stroke-opacity="0.7"/><text x="138" y="17" text-anchor="middle" fill="#ff36b0">Next.js</text>
-      <rect x="194" y="0" width="128" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="258" y="17" text-anchor="middle" fill="#f3f0e8">Tailwind CSS</text>
-      <rect x="332" y="0" width="92" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="378" y="17" text-anchor="middle" fill="#f3f0e8">Angular</text>
+  <!-- 0x02 // BACKEND & ARCHITECTURE -->
+  <g transform="translate(610, 68)">
+    <polygon points="0,0 554,0 570,16 570,144 14,144 0,130" fill="#100d18" stroke="#ff2a4d" stroke-opacity="0.6" stroke-width="1.3"/>
+    <path d="M 0,18 V 0 H 18 M 554,0 L 570,16" fill="none" stroke="#ff2a4d" stroke-width="2"/>
+    <text x="20" y="27" class="m" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff2a4d">0x02 // BACKEND &amp; ARCHITECTURE</text>
+    <g transform="translate(384, 15)" fill="#ff2a4d">
+      <rect x="0" width="10" height="10"/><rect x="13" width="10" height="10"/><rect x="26" width="10" height="10"/>
+      <rect x="39" width="10" height="10"/><rect x="52" width="10" height="10"/><rect x="65" width="10" height="10"/>
+      <rect x="78" width="10" height="10"/><rect x="91" width="10" height="10"/><rect x="104" width="10" height="10" fill-opacity="0.25"/>
+      <text x="166" y="9.5" text-anchor="end" class="m" font-size="10.5" font-weight="700">95%</text>
     </g>
-    <g transform="translate(20, 84)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="80" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="40" y="17" text-anchor="middle" fill="#f3f0e8">Redux</text>
-      <rect x="90" y="0" width="104" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="142" y="17" text-anchor="middle" fill="#f3f0e8">Bootstrap</text>
-      <rect x="204" y="0" width="136" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="272" y="17" text-anchor="middle" fill="#f3f0e8">Technical SEO</text>
-    </g>
-  </g>
+    <line x1="20" y1="40" x2="550" y2="40" stroke="#f3f0e8" stroke-opacity="0.1"/>
 
-  <!-- CARD 0x04: DATA & DELIVERY -->
-  <g transform="translate(610, 210)">
-    <polygon points="0,0 554,0 566,12 566,124 0,124" fill="#100d18" stroke="#39ff14" stroke-opacity="0.45" stroke-width="1.2"/>
-    <rect width="4" height="124" fill="#39ff14"/>
-    <text x="20" y="28" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#39ff14">0x04 // DATA &amp; DELIVERY</text>
-    <text x="548" y="28" text-anchor="end" class="mono" font-size="10" letter-spacing="1.4" fill="#a29db3">8 MODULES</text>
-    <line x1="20" y1="38" x2="548" y2="38" stroke="#f3f0e8" stroke-opacity="0.1"/>
-
-    <g transform="translate(20, 50)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="114" height="26" fill="#0d1e12" stroke="#39ff14" stroke-opacity="0.65"/><text x="57" y="17" text-anchor="middle" fill="#39ff14">PostgreSQL</text>
-      <rect x="124" y="0" width="96" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="172" y="17" text-anchor="middle" fill="#f3f0e8">MongoDB</text>
-      <rect x="230" y="0" width="96" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="278" y="17" text-anchor="middle" fill="#f3f0e8">Supabase</text>
-      <rect x="336" y="0" width="96" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="384" y="17" text-anchor="middle" fill="#f3f0e8">Firebase</text>
+    <g transform="translate(20, 54)" class="m" font-size="11.5" font-weight="700">
+      <polygon points="0,0 140,0 148,8 148,30 0,30" fill="#250b14" stroke="#ff2a4d"/><circle cx="14" cy="15" r="3" fill="#ff2a4d"/><text x="80" y="19" text-anchor="middle" fill="#ff2a4d">ASP.NET Core</text>
+      <polygon points="158,0 250,0 258,8 258,30 158,30" fill="#250b14" stroke="#ff2a4d" stroke-opacity="0.7"/><circle cx="172" cy="15" r="3" fill="#ff2a4d"/><text x="214" y="19" text-anchor="middle" fill="#f3f0e8">Node.js</text>
+      <rect x="268" y="0" width="114" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="325" y="19" text-anchor="middle" fill="#f3f0e8">Express.js</text>
+      <rect x="392" y="0" width="138" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="461" y="19" text-anchor="middle" fill="#f3f0e8">RESTful APIs</text>
     </g>
-    <g transform="translate(20, 84)" class="mono" font-size="11.5" font-weight="700">
-      <rect x="0" y="0" width="64" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="32" y="17" text-anchor="middle" fill="#f3f0e8">Git</text>
-      <rect x="74" y="0" width="76" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="112" y="17" text-anchor="middle" fill="#f3f0e8">CI/CD</text>
-      <rect x="160" y="0" width="70" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="195" y="17" text-anchor="middle" fill="#f3f0e8">Jest</text>
-      <rect x="240" y="0" width="80" height="26" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="280" y="17" text-anchor="middle" fill="#f3f0e8">Agile</text>
+    <g transform="translate(20, 94)" class="m" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="122" height="28" fill="#161320" stroke="#ff2a4d" stroke-opacity="0.45"/><text x="61" y="18" text-anchor="middle" fill="#f3f0e8">WebSockets</text>
+      <rect x="132" y="0" width="174" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="219" y="18" text-anchor="middle" fill="#a29db3">Clean OOP &amp; SOLID</text>
+      <rect x="316" y="0" width="126" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="379" y="18" text-anchor="middle" fill="#a29db3">RBAC / JWT</text>
     </g>
   </g>
 
-  <rect width="1200" height="350" fill="url(#scanLoad)" pointer-events="none"/>
+  <!-- 0x03 // FRONTEND & INTERFACE -->
+  <g transform="translate(20, 226)">
+    <polygon points="0,0 554,0 570,16 570,144 14,144 0,130" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.6" stroke-width="1.3"/>
+    <path d="M 0,18 V 0 H 18 M 554,0 L 570,16" fill="none" stroke="#ff36b0" stroke-width="2"/>
+    <text x="20" y="27" class="m" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff36b0">0x03 // FRONTEND &amp; INTERFACE</text>
+    <g transform="translate(384, 15)" fill="#ff36b0">
+      <rect x="0" width="10" height="10"/><rect x="13" width="10" height="10"/><rect x="26" width="10" height="10"/>
+      <rect x="39" width="10" height="10"/><rect x="52" width="10" height="10"/><rect x="65" width="10" height="10"/>
+      <rect x="78" width="10" height="10"/><rect x="91" width="10" height="10"/><rect x="104" width="10" height="10" fill-opacity="0.25"/>
+      <text x="166" y="9.5" text-anchor="end" class="m" font-size="10.5" font-weight="700">94%</text>
+    </g>
+    <line x1="20" y1="40" x2="550" y2="40" stroke="#f3f0e8" stroke-opacity="0.1"/>
+
+    <g transform="translate(20, 54)" class="m" font-size="11.5" font-weight="700">
+      <polygon points="0,0 92,0 100,8 100,30 0,30" fill="#240d20" stroke="#ff36b0"/><circle cx="14" cy="15" r="3" fill="#ff36b0"/><text x="56" y="19" text-anchor="middle" fill="#ff36b0">React</text>
+      <polygon points="110,0 206,0 214,8 214,30 110,30" fill="#240d20" stroke="#ff36b0" stroke-opacity="0.75"/><circle cx="124" cy="15" r="3" fill="#ff36b0"/><text x="168" y="19" text-anchor="middle" fill="#f3f0e8">Next.js</text>
+      <rect x="224" y="0" width="132" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="290" y="19" text-anchor="middle" fill="#f3f0e8">Tailwind CSS</text>
+      <rect x="366" y="0" width="96" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="414" y="19" text-anchor="middle" fill="#f3f0e8">Angular</text>
+    </g>
+    <g transform="translate(20, 94)" class="m" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="84" height="28" fill="#161320" stroke="#ff36b0" stroke-opacity="0.45"/><text x="42" y="18" text-anchor="middle" fill="#f3f0e8">Redux</text>
+      <rect x="94" y="0" width="104" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="146" y="18" text-anchor="middle" fill="#a29db3">Bootstrap</text>
+      <rect x="208" y="0" width="144" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="280" y="18" text-anchor="middle" fill="#a29db3">Technical SEO</text>
+    </g>
+  </g>
+
+  <!-- 0x04 // DATA & DELIVERY -->
+  <g transform="translate(610, 226)">
+    <polygon points="0,0 554,0 570,16 570,144 14,144 0,130" fill="#100d18" stroke="#39ff14" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M 0,18 V 0 H 18 M 554,0 L 570,16" fill="none" stroke="#39ff14" stroke-width="2"/>
+    <text x="20" y="27" class="m" font-size="12" font-weight="700" letter-spacing="1.8" fill="#39ff14">0x04 // DATA STORES &amp; DELIVERY</text>
+    <g transform="translate(384, 15)" fill="#39ff14">
+      <rect x="0" width="10" height="10"/><rect x="13" width="10" height="10"/><rect x="26" width="10" height="10"/>
+      <rect x="39" width="10" height="10"/><rect x="52" width="10" height="10"/><rect x="65" width="10" height="10"/>
+      <rect x="78" width="10" height="10"/><rect x="91" width="10" height="10" fill-opacity="0.25"/><rect x="104" width="10" height="10" fill-opacity="0.25"/>
+      <text x="166" y="9.5" text-anchor="end" class="m" font-size="10.5" font-weight="700">91%</text>
+    </g>
+    <line x1="20" y1="40" x2="550" y2="40" stroke="#f3f0e8" stroke-opacity="0.1"/>
+
+    <g transform="translate(20, 54)" class="m" font-size="11.5" font-weight="700">
+      <polygon points="0,0 124,0 132,8 132,30 0,30" fill="#0d2013" stroke="#39ff14"/><circle cx="14" cy="15" r="3" fill="#39ff14"/><text x="72" y="19" text-anchor="middle" fill="#39ff14">PostgreSQL</text>
+      <polygon points="142,0 242,0 250,8 250,30 142,30" fill="#0d2013" stroke="#39ff14" stroke-opacity="0.7"/><circle cx="156" cy="15" r="3" fill="#39ff14"/><text x="202" y="19" text-anchor="middle" fill="#f3f0e8">MongoDB</text>
+      <rect x="260" y="0" width="102" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="311" y="19" text-anchor="middle" fill="#f3f0e8">Supabase</text>
+      <rect x="372" y="0" width="102" height="30" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.22"/><text x="423" y="19" text-anchor="middle" fill="#f3f0e8">Firebase</text>
+    </g>
+    <g transform="translate(20, 94)" class="m" font-size="11.5" font-weight="700">
+      <rect x="0" y="0" width="96" height="28" fill="#161320" stroke="#39ff14" stroke-opacity="0.4"/><text x="48" y="18" text-anchor="middle" fill="#f3f0e8">Git &amp; CI/CD</text>
+      <rect x="106" y="0" width="76" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="144" y="18" text-anchor="middle" fill="#a29db3">Jest</text>
+      <rect x="192" y="0" width="120" height="28" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.2"/><text x="252" y="18" text-anchor="middle" fill="#a29db3">Agile Sprints</text>
+    </g>
+  </g>
 </svg>

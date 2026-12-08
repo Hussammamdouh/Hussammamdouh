@@ -1,106 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="Process Monitor and Operating Principle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 325" width="100%" height="100%" role="img" aria-label="Process Monitor and Operating Principle">
   <defs>
     <style><![CDATA[
-      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
-      .disp { font-family: 'Saira Extra Condensed', 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Arial Narrow', sans-serif; }
-      .body { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
-      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      .live-dot { animation: blink 1.9s ease-in-out infinite; }
+      .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
+      .b { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
+      @keyframes pDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes waveDash { to { stroke-dashoffset: -48; } }
+      .ld { animation: pDot 1.7s ease-in-out infinite; }
+      .wv { stroke-dasharray: 24 6; animation: waveDash 2.2s linear infinite; }
     ]]></style>
-    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <pattern id="scan2" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.32"/>
+    <pattern id="gTel" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="320" rx="2" fill="#07060b"/>
-  <rect width="1200" height="320" fill="url(#grid2)"/>
+  <rect width="1200" height="325" fill="#07060b"/>
+  <rect width="1200" height="325" fill="url(#gTel)"/>
 
-  <!-- LEFT PANEL: PROCESS MONITOR (3 ACTIVE) -->
-  <g transform="translate(24, 16)">
-    <polygon points="0,0 554,0 568,14 568,288 14,288 0,274" fill="#100d18" fill-opacity="0.9" stroke="#ff2a4d" stroke-opacity="0.45" stroke-width="1.2"/>
-    <rect x="1" y="1" width="566" height="38" fill="#171122"/>
-    <line x1="0" y1="39" x2="568" y2="39" stroke="#ff2a4d" stroke-opacity="0.35"/>
+  <!-- LEFT: LIVE KERNEL PROCESS MONITOR -->
+  <g transform="translate(20, 14)">
+    <polygon points="0,0 558,0 574,16 574,296 16,296 0,280" fill="#100d18" stroke="#ff2a4d" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="M 0,16 L 0,0 L 16,0 M 558,0 L 574,16 M 574,280 L 574,296 L 558,296" fill="none" stroke="#fcee0a" stroke-width="1.8"/>
+    <rect x="1" y="1" width="572" height="38" fill="#181022"/>
+    <circle cx="20" cy="20" r="4.5" fill="#39ff14" class="ld"/>
+    <text x="34" y="24" class="m" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#f3f0e8">PROCESS MONITOR · 3 ACTIVE THREADS</text>
+    <text x="556" y="24" text-anchor="end" class="m" font-size="10.5" fill="#39ff14">CPU: NOMINAL</text>
 
-    <circle cx="20" cy="20" r="4" fill="#39ff14" class="live-dot"/>
-    <text x="34" y="24" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#f3f0e8">PROCESS MONITOR · 3 ACTIVE</text>
-    <text x="550" y="24" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.5" fill="#ff2a4d">HM//KERNEL</text>
-
-    <!-- Process 01 -->
-    <g transform="translate(18, 56)">
-      <rect width="532" height="64" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <rect width="3" height="64" fill="#39ff14"/>
-      <text x="16" y="25" class="body" font-size="14.5" font-weight="700" fill="#f3f0e8">Building a Learning Management System</text>
-      <text x="16" y="47" class="mono" font-size="10.5" letter-spacing="1.4" fill="#a29db3">C# · ASP.NET CORE · POSTGRESQL · CLEAN OOP</text>
-      <rect x="430" y="18" width="88" height="26" fill="#0d1e12" stroke="#39ff14" stroke-opacity="0.6"/>
-      <circle cx="444" cy="31" r="3.5" fill="#39ff14" class="live-dot"/>
-      <text x="454" y="35" class="mono" font-size="10" font-weight="700" letter-spacing="1.2" fill="#39ff14">RUNNING</text>
+    <!-- Thread 1 -->
+    <g transform="translate(16, 54)">
+      <rect width="542" height="68" fill="#09080f" stroke="#39ff14" stroke-opacity="0.35"/>
+      <rect width="4" height="68" fill="#39ff14"/>
+      <text x="16" y="22" class="m" font-size="10" fill="#39ff14">PID 0x01 // CORE BUILD</text>
+      <text x="16" y="42" class="b" font-size="14.5" font-weight="700" fill="#f3f0e8">Learning Management System (.NET Core)</text>
+      <text x="16" y="59" class="m" font-size="10" fill="#a29db3">C# · ASP.NET CORE · POSTGRESQL · LAYERED OOP</text>
+      <!-- Live Waveform Sparkline -->
+      <polyline points="356,38 368,38 374,22 380,48 386,28 392,38 408,38" fill="none" stroke="#39ff14" stroke-width="1.5" class="wv"/>
+      <rect x="424" y="20" width="102" height="28" fill="#0d1f13" stroke="#39ff14" stroke-opacity="0.7"/>
+      <circle cx="439" cy="34" r="3.5" fill="#39ff14" class="ld"/>
+      <text x="450" y="38" class="m" font-size="10.5" font-weight="700" fill="#39ff14">RUNNING</text>
     </g>
 
-    <!-- Process 02 -->
-    <g transform="translate(18, 132)">
-      <rect width="532" height="64" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <rect width="3" height="64" fill="#39ff14"/>
-      <text x="16" y="25" class="body" font-size="14.5" font-weight="700" fill="#f3f0e8">Freelance Full-Stack Builds for Clients</text>
-      <text x="16" y="47" class="mono" font-size="10.5" letter-spacing="1.4" fill="#a29db3">PART-TIME · SINCE JAN 2024 · END-TO-END DELIVERY</text>
-      <rect x="430" y="18" width="88" height="26" fill="#0d1e12" stroke="#39ff14" stroke-opacity="0.6"/>
-      <circle cx="444" cy="31" r="3.5" fill="#39ff14" class="live-dot"/>
-      <text x="454" y="35" class="mono" font-size="10" font-weight="700" letter-spacing="1.2" fill="#39ff14">RUNNING</text>
+    <!-- Thread 2 -->
+    <g transform="translate(16, 134)">
+      <rect width="542" height="68" fill="#09080f" stroke="#ff36b0" stroke-opacity="0.35"/>
+      <rect width="4" height="68" fill="#ff36b0"/>
+      <text x="16" y="22" class="m" font-size="10" fill="#ff36b0">PID 0x02 // CLIENT CONTRACTS</text>
+      <text x="16" y="42" class="b" font-size="14.5" font-weight="700" fill="#f3f0e8">Freelance Full-Stack Production Systems</text>
+      <text x="16" y="59" class="m" font-size="10" fill="#a29db3">REACT · NEXT.JS · NODE.JS · SINCE JAN 2024</text>
+      <polyline points="356,38 366,38 373,25 379,45 386,30 394,38 408,38" fill="none" stroke="#ff36b0" stroke-width="1.5" class="wv"/>
+      <rect x="424" y="20" width="102" height="28" fill="#0d1f13" stroke="#39ff14" stroke-opacity="0.7"/>
+      <circle cx="439" cy="34" r="3.5" fill="#39ff14" class="ld"/>
+      <text x="450" y="38" class="m" font-size="10.5" font-weight="700" fill="#39ff14">RUNNING</text>
     </g>
 
-    <!-- Process 03 -->
-    <g transform="translate(18, 208)">
-      <rect width="532" height="64" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <rect width="3" height="64" fill="#fcee0a"/>
-      <text x="16" y="25" class="body" font-size="14.5" font-weight="700" fill="#f3f0e8">Growing into a Mentored .NET / Full-Stack Team</text>
-      <text x="16" y="47" class="mono" font-size="10.5" letter-spacing="1.4" fill="#a29db3">CAIRO OR REMOTE · OPEN TO FULL-TIME ROLES</text>
-      <rect x="430" y="18" width="88" height="26" fill="#1e1b08" stroke="#fcee0a" stroke-opacity="0.7"/>
-      <rect x="441" y="28" width="6" height="6" fill="#fcee0a"/>
-      <text x="456" y="35" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#fcee0a">OPEN</text>
+    <!-- Thread 3 -->
+    <g transform="translate(16, 214)">
+      <rect width="542" height="66" fill="#09080f" stroke="#fcee0a" stroke-opacity="0.45"/>
+      <rect width="4" height="66" fill="#fcee0a"/>
+      <text x="16" y="21" class="m" font-size="10" fill="#fcee0a">PID 0x03 // NEXT DEPLOYMENT</text>
+      <text x="16" y="41" class="b" font-size="14.5" font-weight="700" fill="#f3f0e8">Mentored .NET / Full-Stack Engineering Team</text>
+      <text x="16" y="57" class="m" font-size="10" fill="#a29db3">CAIRO OR REMOTE · FULL-TIME &amp; CONTRACT</text>
+      <rect x="424" y="19" width="102" height="28" fill="#1f1b08" stroke="#fcee0a" stroke-opacity="0.8"/>
+      <rect x="438" y="30" width="6" height="6" fill="#fcee0a"/>
+      <text x="454" y="37" class="m" font-size="10.5" font-weight="700" fill="#fcee0a">OPEN</text>
     </g>
   </g>
 
-  <!-- RIGHT PANEL: OPERATING PRINCIPLE -->
-  <g transform="translate(608, 16)">
-    <polygon points="0,0 554,0 568,14 568,288 14,288 0,274" fill="#100d18" fill-opacity="0.9" stroke="#ff36b0" stroke-opacity="0.45" stroke-width="1.2"/>
-    <rect x="1" y="1" width="566" height="38" fill="#171122"/>
-    <line x1="0" y1="39" x2="568" y2="39" stroke="#ff36b0" stroke-opacity="0.35"/>
+  <!-- RIGHT: OPERATING PRINCIPLE & CLIENT PROTOCOL -->
+  <g transform="translate(606, 14)">
+    <polygon points="0,0 558,0 574,16 574,296 16,296 0,280" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.55" stroke-width="1.3"/>
+    <rect x="1" y="1" width="572" height="38" fill="#181022"/>
+    <text x="18" y="24" class="m" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#ff36b0">// OPERATING PRINCIPLE &amp; CLIENT SLA</text>
+    <text x="556" y="24" text-anchor="end" class="m" font-size="10.5" fill="#fcee0a">P.01—P.04</text>
 
-    <text x="18" y="24" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#ff36b0">// OPERATING PRINCIPLE</text>
-    <text x="550" y="24" text-anchor="end" class="mono" font-size="10.5" letter-spacing="1.5" fill="#fcee0a">ARCH.DOCTRINE</text>
-
-    <!-- Core Quote Box -->
-    <g transform="translate(18, 54)">
-      <rect width="532" height="60" fill="#150d1c" stroke="#ff2a4d" stroke-opacity="0.3"/>
-      <rect width="4" height="60" fill="#ff2a4d"/>
-      <text x="18" y="25" class="body" font-size="14.5" font-weight="700" fill="#fcee0a">"Anyone can ship a demo. I build the layer underneath</text>
-      <text x="18" y="46" class="body" font-size="14.5" font-weight="700" fill="#f3f0e8">that survives real traffic."</text>
+    <!-- Highlighted Manifesto -->
+    <g transform="translate(18, 52)">
+      <polygon points="0,0 526,0 538,12 538,64 0,64" fill="#190d1e" stroke="#ff2a4d" stroke-opacity="0.55"/>
+      <rect width="5" height="64" fill="#fcee0a"/>
+      <text x="18" y="27" class="b" font-size="15" font-weight="700" fill="#fcee0a">"Anyone can ship a demo. I build the layer underneath</text>
+      <text x="18" y="49" class="b" font-size="15" font-weight="700" fill="#f3f0e8">that survives real production traffic."</text>
     </g>
 
-    <!-- 01, 02, 03 Rules -->
+    <!-- 2x2 Tactical Execution Cards (P.01 to P.04 from portfolio) -->
     <g transform="translate(18, 130)">
-      <text x="0" y="18" class="mono" font-size="12.5" font-weight="700" fill="#fcee0a">01 //</text>
-      <text x="48" y="18" class="body" font-size="13.5" fill="#f3f0e8">Data model first — the API falls out of a schema that is correct.</text>
-      <line x1="0" y1="32" x2="532" y2="32" stroke="#f3f0e8" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+      <rect width="262" height="68" fill="#09080f" stroke="#f3f0e8" stroke-opacity="0.14"/>
+      <text x="12" y="21" class="m" font-size="10.5" font-weight="700" fill="#fcee0a">P.01 // ASYNC-FIRST</text>
+      <text x="12" y="40" class="b" font-size="12" fill="#a29db3">Clear written updates you can</text>
+      <text x="12" y="56" class="b" font-size="12" fill="#a29db3">review without scheduling calls.</text>
 
-      <text x="0" y="56" class="mono" font-size="12.5" font-weight="700" fill="#ff2a4d">02 //</text>
-      <text x="48" y="56" class="body" font-size="13.5" fill="#f3f0e8">Transport, rules &amp; storage stay separated so features don't leak.</text>
-      <line x1="0" y1="70" x2="532" y2="70" stroke="#f3f0e8" stroke-opacity="0.1" stroke-dasharray="4 4"/>
+      <g transform="translate(276, 0)">
+        <rect width="262" height="68" fill="#09080f" stroke="#f3f0e8" stroke-opacity="0.14"/>
+        <text x="12" y="21" class="m" font-size="10.5" font-weight="700" fill="#ff2a4d">P.02 // MEASURED FIXES</text>
+        <text x="12" y="40" class="b" font-size="12" fill="#a29db3">Benchmark before optimizing;</text>
+        <text x="12" y="56" class="b" font-size="12" fill="#a29db3">every fix ships with numbers.</text>
+      </g>
 
-      <text x="0" y="94" class="mono" font-size="12.5" font-weight="700" fill="#39ff14">03 //</text>
-      <text x="48" y="94" class="body" font-size="13.5" fill="#f3f0e8">I stay on after launch. Production is where the real bugs live.</text>
-    </g>
+      <g transform="translate(0, 80)">
+        <rect width="262" height="68" fill="#09080f" stroke="#f3f0e8" stroke-opacity="0.14"/>
+        <text x="12" y="21" class="m" font-size="10.5" font-weight="700" fill="#ff36b0">P.03 // ATOMIC COMMITS</text>
+        <text x="12" y="40" class="b" font-size="12" fill="#a29db3">Small reviewable PRs over one</text>
+        <text x="12" y="56" class="b" font-size="12" fill="#a29db3">risky drop at the deadline.</text>
+      </g>
 
-    <!-- Bottom Client Protocol Bar -->
-    <g transform="translate(18, 244)">
-      <rect width="532" height="28" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <text x="12" y="18" class="mono" font-size="10" letter-spacing="1.4" fill="#a29db3">
-        <tspan fill="#ff36b0">PROTOCOL:</tspan> ASYNC-FIRST · MEASURED FIXES · SMALL COMMITS · FULL RUNBOOKS
-      </text>
+      <g transform="translate(276, 80)">
+        <rect width="262" height="68" fill="#09080f" stroke="#f3f0e8" stroke-opacity="0.14"/>
+        <text x="12" y="21" class="m" font-size="10.5" font-weight="700" fill="#39ff14">P.04 // CLEAN HANDOVER</text>
+        <text x="12" y="40" class="b" font-size="12" fill="#a29db3">Architecture docs &amp; runbook</text>
+        <text x="12" y="56" class="b" font-size="12" fill="#a29db3">included — not just repo access.</text>
+      </g>
     </g>
   </g>
-
-  <rect width="1200" height="320" fill="url(#scan2)" pointer-events="none"/>
 </svg>
