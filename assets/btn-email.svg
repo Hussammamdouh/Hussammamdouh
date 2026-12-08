@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 48" width="230" height="48" role="img" aria-label="Transmit Email">
+  <polygon points="1,1 216,1 229,14 229,47 10,47 1,38" fill="#100d18" stroke="#ff2a4d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="5" height="46" fill="#ff2a4d"/>
+  <text x="22" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#f3f0e8">TRANSMIT EMAIL <tspan fill="#ff2a4d">↗</tspan></text>
+</svg>

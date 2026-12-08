@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="240" height="48" role="img" aria-label="LinkedIn Uplink">
+  <polygon points="1,1 226,1 239,14 239,47 10,47 1,38" fill="#100d18" stroke="#ff36b0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="5" height="46" fill="#ff36b0"/>
+  <text x="22" y="29" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#f3f0e8">LINKEDIN // UPLINK <tspan fill="#ff36b0">↗</tspan></text>
+</svg>

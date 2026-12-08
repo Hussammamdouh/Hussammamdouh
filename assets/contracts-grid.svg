@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="100%" height="100%" role="img" aria-label="02 // CONTRACTS — Selected Work">
+  <defs>
+    <style><![CDATA[
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
+      .disp { font-family: 'Saira Extra Condensed', 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Arial Narrow', sans-serif; }
+      .body { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
+    ]]></style>
+    <pattern id="gridWork" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <pattern id="hazardR" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="10" height="20" fill="#ff2a4d"/>
+      <rect x="10" width="10" height="20" fill="#0a0910"/>
+    </pattern>
+    <pattern id="scanWork" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="470" fill="#07060b"/>
+  <rect width="1200" height="470" fill="url(#gridWork)"/>
+
+  <!-- Section Header -->
+  <g transform="translate(24, 18)">
+    <rect x="0" y="0" width="8" height="28" fill="#ff2a4d"/>
+    <text x="20" y="21" class="mono" font-size="15" font-weight="700" letter-spacing="2.2" fill="#f3f0e8">
+      <tspan fill="#fcee0a">02 //</tspan> CONTRACTS — SELECTED PRODUCTION BUILDS
+    </text>
+    <text x="955" y="20" text-anchor="end" class="mono" font-size="11" letter-spacing="1.6" fill="#a29db3">/SRV/WORK — 5 RECORDS</text>
+    <rect x="976" y="9" width="176" height="8" fill="url(#hazardR)"/>
+    <line x1="0" y1="38" x2="1152" y2="38" stroke="#f3f0e8" stroke-opacity="0.14"/>
+  </g>
+
+  <!-- ROW 1: 3 CARDS -->
+  <!-- Record 01: ALSaif Fintech -->
+  <g transform="translate(24, 72)">
+    <polygon points="0,0 356,0 370,14 370,186 0,186" fill="#100d18" stroke="#fcee0a" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect width="370" height="32" fill="#18141c"/>
+    <text x="14" y="21" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#fcee0a">01 // FINTECH · REAL-TIME</text>
+    <text x="356" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
+
+    <text x="16" y="64" class="body" font-size="17" font-weight="700" fill="#f3f0e8">ALSaif Fintech Analytics</text>
+    <text x="16" y="90" class="body" font-size="12.5" fill="#a29db3">Real-time UAE stock tracking (DFM / ADX),</text>
+    <text x="16" y="109" class="body" font-size="12.5" fill="#a29db3">dynamic market insights &amp; live RBAC chat</text>
+    <text x="16" y="128" class="body" font-size="12.5" fill="#a29db3">with an integrated admin ops dashboard.</text>
+
+    <line x1="16" y1="148" x2="354" y2="148" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="16" y="170" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#fcee0a">REACT · NODE.JS · WEBSOCKETS · RBAC</text>
+  </g>
+
+  <!-- Record 02: Smartspace.AI -->
+  <g transform="translate(415, 72)">
+    <polygon points="0,0 356,0 370,14 370,186 0,186" fill="#100d18" stroke="#ff2a4d" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect width="370" height="32" fill="#1c1118"/>
+    <text x="14" y="21" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ff2a4d">02 // AI · E-COMMERCE</text>
+    <text x="356" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
+
+    <text x="16" y="64" class="body" font-size="17" font-weight="700" fill="#f3f0e8">Smartspace.AI Interiors</text>
+    <text x="16" y="90" class="body" font-size="12.5" fill="#a29db3">AI room-redesign platform transforming user</text>
+    <text x="16" y="109" class="body" font-size="12.5" fill="#a29db3">photos into instant layout variations wired</text>
+    <text x="16" y="128" class="body" font-size="12.5" fill="#a29db3">into a complete catalog &amp; checkout flow.</text>
+
+    <line x1="16" y1="148" x2="354" y2="148" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="16" y="170" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#ff2a4d">REACT · NODE · EXPRESS · FIREBASE</text>
+  </g>
+
+  <!-- Record 03: Dentalkit -->
+  <g transform="translate(806, 72)">
+    <polygon points="0,0 356,0 370,14 370,186 0,186" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect width="370" height="32" fill="#1b1120"/>
+    <text x="14" y="21" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#ff36b0">03 // E-COMMERCE · MERN</text>
+    <text x="356" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
+
+    <text x="16" y="64" class="body" font-size="17" font-weight="700" fill="#f3f0e8">Dentalkit Storefront</text>
+    <text x="16" y="90" class="body" font-size="12.5" fill="#a29db3">End-to-end dental equipment commerce</text>
+    <text x="16" y="109" class="body" font-size="12.5" fill="#a29db3">platform with centralized inventory control,</text>
+    <text x="16" y="128" class="body" font-size="12.5" fill="#a29db3">fulfillment tracking &amp; admin role separation.</text>
+
+    <line x1="16" y1="148" x2="354" y2="148" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="16" y="170" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#ff36b0">REACT · NODE · EXPRESS · MONGODB</text>
+  </g>
+
+  <!-- ROW 2: 2 WIDE CARDS -->
+  <!-- Record 04: Joystick -->
+  <g transform="translate(24, 276)">
+    <polygon points="0,0 552,0 566,14 566,174 0,174" fill="#100d18" stroke="#f3f0e8" stroke-opacity="0.25" stroke-width="1.2"/>
+    <rect width="566" height="32" fill="#161420"/>
+    <text x="14" y="21" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#f3f0e8">04 // AGENCY · PERFORMANCE &amp; SEO</text>
+    <text x="550" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#39ff14">DEPLOYED</text>
+
+    <text x="16" y="64" class="body" font-size="17" font-weight="700" fill="#f3f0e8">Joystick Corporate Agency Platform</text>
+    <text x="16" y="90" class="body" font-size="13" fill="#a29db3">Custom-engineered corporate marketing platform built without page builders —</text>
+    <text x="16" y="110" class="body" font-size="13" fill="#a29db3">zero-CLS reserved media dimensions, deferred scripts &amp; first-class technical SEO.</text>
+
+    <line x1="16" y1="136" x2="550" y2="136" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="16" y="158" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#f3f0e8">JAVASCRIPT · CORE WEB VITALS · TECHNICAL SEO ARCHITECTURE</text>
+  </g>
+
+  <!-- Record 05: LMS -->
+  <g transform="translate(610, 276)">
+    <polygon points="0,0 552,0 566,14 566,174 0,174" fill="#100d18" stroke="#39ff14" stroke-opacity="0.5" stroke-width="1.2"/>
+    <rect width="566" height="32" fill="#101c14"/>
+    <text x="14" y="21" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#39ff14">05 // EDUCATION · CLEAN ARCHITECTURE</text>
+    <text x="550" y="21" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#fcee0a">IN PROGRESS</text>
+
+    <text x="16" y="64" class="body" font-size="17" font-weight="700" fill="#f3f0e8">Learning Management System (.NET Core)</text>
+    <text x="16" y="90" class="body" font-size="13" fill="#a29db3">Full-stack cohort &amp; instructor platform built in C# and ASP.NET Core over</text>
+    <text x="16" y="110" class="body" font-size="13" fill="#a29db3">normalized PostgreSQL — strict Transport / Rules / Storage layer separation.</text>
+
+    <line x1="16" y1="136" x2="550" y2="136" stroke="#f3f0e8" stroke-opacity="0.1"/>
+    <text x="16" y="158" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#39ff14">C# · ASP.NET CORE · POSTGRESQL · OOP · LAYERED ARCHITECTURE</text>
+  </g>
+
+  <rect width="1200" height="470" fill="url(#scanWork)" pointer-events="none"/>
+</svg>
