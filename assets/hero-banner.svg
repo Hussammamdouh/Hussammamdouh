@@ -252,7 +252,8 @@
     <text x="42" y="462" class="m" font-size="11.5" letter-spacing="1.5" fill="#a29db3">
       <tspan fill="#39ff14" font-weight="700">[OK]</tspan> BOOT HM//OS 7.41   <tspan fill="#ff2a4d">///</tspan>   <tspan fill="#39ff14" font-weight="700">[OK]</tspan> SCHEMA-&gt;API-&gt;UI PIPELINE READY   <tspan fill="#ff2a4d">///</tspan>   <tspan fill="#fcee0a" font-weight="700">DOCTRINE:</tspan> BUILT TO SURVIVE REAL TRAFFIC
     </text>
-    <text x="1166" y="462" text-anchor="end" class="m" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#ff36b0">OVERDRIVE ▸</text>
+    <text x="1152" y="462" text-anchor="end" class="m" font-size="11.5" font-weight="700" letter-spacing="1.8" fill="#ff36b0">OVERDRIVE</text>
+    <polygon points="1160,453 1168,458 1160,463" fill="#ff36b0"/>
 
     <!-- Sweeping Laser Scanline & CRT Overlay -->
     <rect x="0" y="0" width="1200" height="2.5" fill="url(#gBeam)" class="swp"/>

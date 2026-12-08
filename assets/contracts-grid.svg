@@ -3,7 +3,6 @@
     <style><![CDATA[
       .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
       .b { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
-      .d { font-family: 'Saira Extra Condensed', 'Bahnschrift SemiCondensed', 'Bahnschrift', 'Arial Narrow', sans-serif; }
     ]]></style>
     <pattern id="gWk" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035"/>
@@ -16,10 +15,12 @@
   <rect width="1200" height="500" fill="#07060b"/>
   <rect width="1200" height="500" fill="url(#gWk)"/>
 
-  <!-- Section Header -->
+  <!-- Section Header with Folder/Dossier Vector Icon -->
   <g transform="translate(20, 16)">
-    <rect width="12" height="28" fill="#ff2a4d"/>
-    <text x="24" y="20" class="m" font-size="15" font-weight="700" letter-spacing="2.2" fill="#f3f0e8">
+    <g transform="translate(0, 4)" fill="none" stroke="#ff2a4d" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M1,3 h7 l2,3 h10 v12 H1 Z"/>
+    </g>
+    <text x="30" y="20" class="m" font-size="15" font-weight="700" letter-spacing="2.2" fill="#f3f0e8">
       <tspan fill="#fcee0a">02 //</tspan> CONTRACTS — PRODUCTION CASE DOSSIERS
     </text>
     <text x="944" y="19" text-anchor="end" class="m" font-size="11" letter-spacing="1.6" fill="#a29db3">/SRV/WORK — 5 RECORDS</text>
@@ -27,12 +28,15 @@
     <line x1="0" y1="38" x2="1160" y2="38" stroke="#f3f0e8" stroke-opacity="0.14"/>
   </g>
 
-  <!-- ROW 1: 3 TACTICAL DOSSIER CARDS -->
-  <!-- Dossier 01: ALSaif (Featured Yellow Tab Style) -->
+  <!-- ROW 1 -->
+  <!-- Dossier 01: ALSaif Fintech (Market Pulse Chart Icon) -->
   <g transform="translate(20, 70)">
     <polygon points="0,0 360,0 374,14 374,204 12,204 0,192" fill="#100d18" stroke="#fcee0a" stroke-width="1.4"/>
-    <polygon points="0,0 132,0 144,32 0,32" fill="#fcee0a"/>
-    <text x="14" y="21" class="m" font-size="11.5" font-weight="800" fill="#0a0910">REC.01 // FINTECH</text>
+    <polygon points="0,0 148,0 160,32 0,32" fill="#fcee0a"/>
+    <g transform="translate(12, 9)" fill="none" stroke="#0a0910" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="1,11 5,7 8,10 14,3"/><polyline points="10,3 14,3 14,7"/>
+    </g>
+    <text x="33" y="21" class="m" font-size="11" font-weight="800" fill="#0a0910">REC.01 // FINTECH</text>
     <circle cx="288" cy="17" r="3.5" fill="#39ff14"/>
     <text x="360" y="21" text-anchor="end" class="m" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
     <line x1="0" y1="32" x2="374" y2="32" stroke="#fcee0a" stroke-opacity="0.45"/>
@@ -51,11 +55,14 @@
     <text x="18" y="190" class="m" font-size="10.5" font-weight="700" fill="#fcee0a">REACT · NODE.JS · WEBSOCKETS</text>
   </g>
 
-  <!-- Dossier 02: Smartspace.AI -->
+  <!-- Dossier 02: Smartspace.AI (AI Vision Spark Vector Icon) -->
   <g transform="translate(413, 70)">
     <polygon points="0,0 360,0 374,14 374,204 12,204 0,192" fill="#100d18" stroke="#ff2a4d" stroke-opacity="0.75" stroke-width="1.4"/>
-    <polygon points="0,0 144,0 156,32 0,32" fill="#ff2a4d"/>
-    <text x="14" y="21" class="m" font-size="11.5" font-weight="800" fill="#0a0910">REC.02 // AI + SHOP</text>
+    <polygon points="0,0 160,0 172,32 0,32" fill="#ff2a4d"/>
+    <g transform="translate(12, 9)" fill="none" stroke="#0a0910" stroke-width="1.8" stroke-linejoin="round">
+      <path d="M7,0 L9,5 L14,7 L9,9 L7,14 L5,9 L0,7 L5,5 Z"/>
+    </g>
+    <text x="32" y="21" class="m" font-size="11" font-weight="800" fill="#0a0910">REC.02 // AI + SHOP</text>
     <circle cx="288" cy="17" r="3.5" fill="#39ff14"/>
     <text x="360" y="21" text-anchor="end" class="m" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
     <line x1="0" y1="32" x2="374" y2="32" stroke="#ff2a4d" stroke-opacity="0.45"/>
@@ -68,17 +75,22 @@
     <rect x="18" y="138" width="164" height="20" fill="#210c14" stroke="#ff2a4d" stroke-opacity="0.45"/>
     <text x="100" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#ff2a4d">AI IMAGE PIPELINE</text>
     <rect x="192" y="138" width="164" height="20" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.16"/>
-    <text x="274" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#f3f0e8">SOURCE AVAILABLE ↗</text>
+    <text x="266" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#f3f0e8">GITHUB REPO</text>
+    <g transform="translate(338, 143)" fill="none" stroke="#ff2a4d" stroke-width="1.5"><line x1="1" y1="8" x2="8" y2="1"/><polyline points="3,1 8,1 8,6"/></g>
 
     <line x1="18" y1="170" x2="356" y2="170" stroke="#f3f0e8" stroke-opacity="0.1"/>
     <text x="18" y="190" class="m" font-size="10.5" font-weight="700" fill="#ff2a4d">REACT · EXPRESS · FIREBASE · TAILWIND</text>
   </g>
 
-  <!-- Dossier 03: Dentalkit -->
+  <!-- Dossier 03: Dentalkit (Storefront Bag Vector Icon) -->
   <g transform="translate(806, 70)">
     <polygon points="0,0 360,0 374,14 374,204 12,204 0,192" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.75" stroke-width="1.4"/>
-    <polygon points="0,0 140,0 152,32 0,32" fill="#ff36b0"/>
-    <text x="14" y="21" class="m" font-size="11.5" font-weight="800" fill="#0a0910">REC.03 // COMMERCE</text>
+    <polygon points="0,0 158,0 170,32 0,32" fill="#ff36b0"/>
+    <g transform="translate(12, 8)" fill="none" stroke="#0a0910" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="4" width="12" height="11" rx="1"/>
+      <path d="M4,4V3a3,3 0 0 1 6,0v1"/>
+    </g>
+    <text x="31" y="21" class="m" font-size="11" font-weight="800" fill="#0a0910">REC.03 // COMMERCE</text>
     <circle cx="288" cy="17" r="3.5" fill="#39ff14"/>
     <text x="360" y="21" text-anchor="end" class="m" font-size="10" font-weight="700" fill="#39ff14">DELIVERED</text>
     <line x1="0" y1="32" x2="374" y2="32" stroke="#ff36b0" stroke-opacity="0.45"/>
@@ -91,18 +103,22 @@
     <rect x="18" y="138" width="164" height="20" fill="#210d1f" stroke="#ff36b0" stroke-opacity="0.45"/>
     <text x="100" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#ff36b0">INVENTORY ENGINE</text>
     <rect x="192" y="138" width="164" height="20" fill="#161320" stroke="#f3f0e8" stroke-opacity="0.16"/>
-    <text x="274" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#f3f0e8">SOURCE AVAILABLE ↗</text>
+    <text x="266" y="152" text-anchor="middle" class="m" font-size="9.5" fill="#f3f0e8">GITHUB REPO</text>
+    <g transform="translate(338, 143)" fill="none" stroke="#ff36b0" stroke-width="1.5"><line x1="1" y1="8" x2="8" y2="1"/><polyline points="3,1 8,1 8,6"/></g>
 
     <line x1="18" y1="170" x2="356" y2="170" stroke="#f3f0e8" stroke-opacity="0.1"/>
     <text x="18" y="190" class="m" font-size="10.5" font-weight="700" fill="#ff36b0">REACT · NODE · EXPRESS · MONGODB</text>
   </g>
 
-  <!-- ROW 2: 2 WIDE ARCHITECTURAL DOSSIERS -->
-  <!-- Dossier 04: Joystick -->
+  <!-- ROW 2 -->
+  <!-- Dossier 04: Joystick (High-Speed Bolt Vector Icon) -->
   <g transform="translate(20, 292)">
     <polygon points="0,0 556,0 572,16 572,190 14,190 0,176" fill="#100d18" stroke="#f3f0e8" stroke-opacity="0.32" stroke-width="1.3"/>
-    <polygon points="0,0 164,0 176,32 0,32" fill="#f3f0e8"/>
-    <text x="14" y="21" class="m" font-size="11.5" font-weight="800" fill="#0a0910">REC.04 // WEB PERF</text>
+    <polygon points="0,0 182,0 194,32 0,32" fill="#f3f0e8"/>
+    <g transform="translate(12, 8)" fill="none" stroke="#0a0910" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="8,1 2,9 7,9 6,15 12,7 7,7"/>
+    </g>
+    <text x="31" y="21" class="m" font-size="11" font-weight="800" fill="#0a0910">REC.04 // WEB PERF</text>
     <circle cx="486" cy="17" r="3.5" fill="#39ff14"/>
     <text x="556" y="21" text-anchor="end" class="m" font-size="10" font-weight="700" fill="#39ff14">DEPLOYED</text>
     <line x1="0" y1="32" x2="572" y2="32" stroke="#f3f0e8" stroke-opacity="0.22"/>
@@ -115,11 +131,14 @@
     <text x="18" y="170" class="m" font-size="10.5" font-weight="700" fill="#f3f0e8">JAVASCRIPT · CORE WEB VITALS · ZERO-CLS · TECHNICAL SEO</text>
   </g>
 
-  <!-- Dossier 05: Enterprise LMS (.NET Core) -->
+  <!-- Dossier 05: Enterprise LMS (3-Tier Stack Vector Icon) -->
   <g transform="translate(608, 292)">
     <polygon points="0,0 556,0 572,16 572,190 14,190 0,176" fill="#0e1412" stroke="#39ff14" stroke-opacity="0.7" stroke-width="1.4"/>
-    <polygon points="0,0 174,0 186,32 0,32" fill="#39ff14"/>
-    <text x="14" y="21" class="m" font-size="11.5" font-weight="800" fill="#0a0910">REC.05 // .NET CORE</text>
+    <polygon points="0,0 190,0 202,32 0,32" fill="#39ff14"/>
+    <g transform="translate(12, 8)" fill="none" stroke="#0a0910" stroke-width="1.8" stroke-linejoin="round">
+      <polygon points="7,1 13,4.5 7,8 1,4.5"/><polyline points="1,8.5 7,12 13,8.5"/><polyline points="1,12 7,15.5 13,12"/>
+    </g>
+    <text x="31" y="21" class="m" font-size="11" font-weight="800" fill="#0a0910">REC.05 // .NET CORE</text>
     <rect x="468" y="13" width="7" height="7" fill="#fcee0a"/>
     <text x="556" y="21" text-anchor="end" class="m" font-size="10" font-weight="700" fill="#fcee0a">ACTIVE BUILD</text>
     <line x1="0" y1="32" x2="572" y2="32" stroke="#39ff14" stroke-opacity="0.4"/>

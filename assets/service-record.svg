@@ -1,79 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="100%" height="100%" role="img" aria-label="03 // SERVICE RECORD &amp; FIELD OPS">
   <defs>
     <style><![CDATA[
-      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, ui-monospace, monospace; }
       .body { font-family: 'Chakra Petch', 'Segoe UI', system-ui, sans-serif; }
     ]]></style>
     <pattern id="gridPath" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#f3f0e8" stroke-opacity="0.035" stroke-width="1"/>
-    </pattern>
-    <pattern id="scanPath" width="4" height="3" patternUnits="userSpaceOnUse">
-      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.28"/>
     </pattern>
   </defs>
 
   <rect width="1200" height="290" fill="#07060b"/>
   <rect width="1200" height="290" fill="url(#gridPath)"/>
 
-  <!-- LEFT: 03 // SERVICE RECORD -->
-  <g transform="translate(24, 16)">
-    <polygon points="0,0 714,0 728,14 728,258 0,258" fill="#100d18" stroke="#f3f0e8" stroke-opacity="0.22" stroke-width="1.2"/>
-    <rect width="728" height="34" fill="#171222"/>
-    <text x="16" y="22" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#f3f0e8">
+  <!-- LEFT: 03 // SERVICE RECORD (with Briefcase Vector Icon) -->
+  <g transform="translate(20, 16)">
+    <polygon points="0,0 718,0 732,14 732,258 0,258" fill="#100d18" stroke="#f3f0e8" stroke-opacity="0.24" stroke-width="1.2"/>
+    <rect width="732" height="36" fill="#171222"/>
+    <g transform="translate(16, 10)" fill="none" stroke="#ff2a4d" stroke-width="1.6" stroke-linejoin="round">
+      <rect x="1" y="4" width="15" height="11" rx="1.5"/>
+      <path d="M5.5,4V2.5A1.5,1.5 0 0 1 7,1h3a1.5,1.5 0 0 1 1.5,1.5V4"/>
+    </g>
+    <text x="40" y="23" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#f3f0e8">
       <tspan fill="#ff2a4d">03 //</tspan> SERVICE RECORD — ENGINEERING PATH
     </text>
 
-    <!-- Timeline Vertical Rail -->
-    <line x1="26" y1="54" x2="26" y2="236" stroke="#ff2a4d" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="26" y1="56" x2="26" y2="236" stroke="#ff2a4d" stroke-opacity="0.45" stroke-width="1.5"/>
 
-    <!-- Entry 1 -->
-    <circle cx="26" cy="64" r="4" fill="#fcee0a"/>
+    <rect x="21" y="59" width="10" height="10" fill="#0a0910" stroke="#fcee0a" stroke-width="2"/>
     <text x="44" y="68" class="mono" font-size="11" font-weight="700" fill="#fcee0a">JUL 2025 — MAR 2026</text>
     <text x="220" y="68" class="body" font-size="14" font-weight="700" fill="#f3f0e8">Full-Stack Developer · MKTB LTS</text>
     <text x="44" y="88" class="body" font-size="12.5" fill="#a29db3">Built Twryd B2B platform across 3 role-based dashboards &amp; shipped MERN services directory.</text>
 
-    <!-- Entry 2 -->
-    <circle cx="26" cy="118" r="4" fill="#39ff14"/>
+    <rect x="21" y="113" width="10" height="10" fill="#0a0910" stroke="#39ff14" stroke-width="2"/>
     <text x="44" y="122" class="mono" font-size="11" font-weight="700" fill="#39ff14">JAN 2024 — PRESENT</text>
     <text x="220" y="122" class="body" font-size="14" font-weight="700" fill="#f3f0e8">Freelance Full-Stack Developer (Active)</text>
     <text x="44" y="142" class="body" font-size="12.5" fill="#a29db3">End-to-end client web systems — schemas, REST/WebSocket APIs, React UIs &amp; production ops.</text>
 
-    <!-- Entry 3 -->
-    <circle cx="26" cy="172" r="4" fill="#ff36b0"/>
+    <rect x="21" y="167" width="10" height="10" fill="#0a0910" stroke="#ff36b0" stroke-width="2"/>
     <text x="44" y="176" class="mono" font-size="11" font-weight="700" fill="#ff36b0">2023 — 2024</text>
     <text x="220" y="176" class="body" font-size="14" font-weight="700" fill="#f3f0e8">ITI Internships (Node.js &amp; React) + Junior Dev @ ERSAA</text>
     <text x="44" y="196" class="body" font-size="12.5" fill="#a29db3">REST API architecture, reusable React UI systems, performance debugging &amp; Agile code reviews.</text>
 
-    <!-- Entry 4 -->
-    <circle cx="26" cy="224" r="4" fill="#ff2a4d"/>
+    <rect x="21" y="219" width="10" height="10" fill="#0a0910" stroke="#ff2a4d" stroke-width="2"/>
     <text x="44" y="228" class="mono" font-size="11" font-weight="700" fill="#ff2a4d">2021 — 2025</text>
     <text x="220" y="228" class="body" font-size="14" font-weight="700" fill="#f3f0e8">B.Sc. Computer &amp; Informatics · Suez Canal University</text>
   </g>
 
-  <!-- RIGHT: 04 // FIELD OPS (AIESEC) -->
+  <!-- RIGHT: 04 // FIELD OPS (with Globe Network Vector Icon) -->
   <g transform="translate(772, 16)">
-    <polygon points="0,0 390,0 404,14 404,258 0,258" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.4" stroke-width="1.2"/>
-    <rect width="404" height="34" fill="#1b1120"/>
-    <text x="16" y="22" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff36b0">04 // FIELD OPS — GLOBAL IM</text>
+    <polygon points="0,0 394,0 408,14 408,258 0,258" fill="#100d18" stroke="#ff36b0" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect width="408" height="36" fill="#1b1120"/>
+    <g transform="translate(16, 10)" fill="none" stroke="#ff36b0" stroke-width="1.5">
+      <circle cx="8" cy="8" r="7"/>
+      <ellipse cx="8" cy="8" rx="3.2" ry="7"/>
+      <line x1="1" y1="8" x2="15" y2="8"/>
+    </g>
+    <text x="38" y="23" class="mono" font-size="12" font-weight="700" letter-spacing="1.8" fill="#ff36b0">04 // FIELD OPS — GLOBAL IM</text>
 
     <g transform="translate(16, 52)">
-      <rect width="372" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <text x="12" y="21" class="mono" font-size="10.5" font-weight="700" fill="#fcee0a">V.01 // AIESEC IN UAE (INCL. COP 28)</text>
-      <text x="12" y="42" class="body" font-size="12.5" fill="#a29db3">Finance &amp; Information Management Support Mgr</text>
+      <rect width="376" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
+      <rect width="3" height="58" fill="#fcee0a"/>
+      <text x="14" y="21" class="mono" font-size="10.5" font-weight="700" fill="#fcee0a">V.01 // AIESEC IN UAE (INCL. COP 28)</text>
+      <text x="14" y="42" class="body" font-size="12.5" fill="#a29db3">Finance &amp; Information Management Support Mgr</text>
     </g>
 
     <g transform="translate(16, 120)">
-      <rect width="372" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <text x="12" y="21" class="mono" font-size="10.5" font-weight="700" fill="#ff2a4d">V.02 // AIESEC IN AUSTRIA</text>
-      <text x="12" y="42" class="body" font-size="12.5" fill="#a29db3">Country Manager for Information Management</text>
+      <rect width="376" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
+      <rect width="3" height="58" fill="#ff2a4d"/>
+      <text x="14" y="21" class="mono" font-size="10.5" font-weight="700" fill="#ff2a4d">V.02 // AIESEC IN AUSTRIA</text>
+      <text x="14" y="42" class="body" font-size="12.5" fill="#a29db3">Country Manager for Information Management</text>
     </g>
 
     <g transform="translate(16, 188)">
-      <rect width="372" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
-      <text x="12" y="21" class="mono" font-size="10.5" font-weight="700" fill="#39ff14">V.03 // AIESEC IN GEORGIA</text>
-      <text x="12" y="42" class="body" font-size="12.5" fill="#a29db3">Entity Support Manager — Data &amp; IM Automation</text>
+      <rect width="376" height="58" fill="#0a0910" stroke="#f3f0e8" stroke-opacity="0.12"/>
+      <rect width="3" height="58" fill="#39ff14"/>
+      <text x="14" y="21" class="mono" font-size="10.5" font-weight="700" fill="#39ff14">V.03 // AIESEC IN GEORGIA</text>
+      <text x="14" y="42" class="body" font-size="12.5" fill="#a29db3">Entity Support Manager — Data &amp; IM Automation</text>
     </g>
   </g>
-
-  <rect width="1200" height="290" fill="url(#scanPath)" pointer-events="none"/>
 </svg>

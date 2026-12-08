@@ -7,7 +7,7 @@
 
 <br />
 
-<!-- 05 // UPLINK — CHAMFERED ACTION CONTROLS -->
+<!-- 05 // UPLINK — CHAMFERED ACTION CONTROLS WITH VECTOR ICONS -->
 <p align="center">
   <a href="https://hussammamdouhportfolio.vercel.app/" target="_blank"><img src="./assets/btn-portfolio.svg" height="44" alt="HM//OS Portfolio" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/hussam-mamdouh-a69b45234/" target="_blank"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn Uplink" /></a>&nbsp;&nbsp;
@@ -36,9 +36,9 @@
 </a>
 
 <p align="center">
-  <a href="https://github.com/Hussammamdouh/smartspace-ai"><img src="https://img.shields.io/badge/REC.02_SMARTSPACE.AI-VIEW_SOURCE_%E2%86%97-0a0910?style=for-the-badge&labelColor=ff2a4d&color=100d18" alt="Smartspace.AI Source" /></a>&nbsp;
-  <a href="https://github.com/Hussammamdouh/Dental-kit"><img src="https://img.shields.io/badge/REC.03_DENTALKIT-VIEW_SOURCE_%E2%86%97-0a0910?style=for-the-badge&labelColor=ff36b0&color=100d18" alt="Dentalkit Source" /></a>&nbsp;
-  <a href="https://hussammamdouhportfolio.vercel.app/#work"><img src="https://img.shields.io/badge/HM%2F%2FOS_ARCHIVE-ALL_5_CASE_STUDIES_%E2%86%97-0a0910?style=for-the-badge&labelColor=fcee0a&color=100d18" alt="All Case Studies" /></a>
+  <a href="https://github.com/Hussammamdouh/smartspace-ai"><img src="./assets/btn-src-smartspace.svg" height="36" alt="Smartspace.AI Source" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Hussammamdouh/Dental-kit"><img src="./assets/btn-src-dentalkit.svg" height="36" alt="Dentalkit Source" /></a>&nbsp;&nbsp;
+  <a href="https://hussammamdouhportfolio.vercel.app/#work"><img src="./assets/btn-case-studies.svg" height="36" alt="All 5 Case Dossiers" /></a>
 </p>
 
 <!-- 03 & 04 // SERVICE RECORD & GLOBAL FIELD OPS -->
